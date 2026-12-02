@@ -10,9 +10,9 @@ const supabaseAnonKey = process.env.SUPABASE_ANON_KEY || process.env.VITE_SUPABA
 async function run() {
   const supabase = createClient(supabaseUrl!, supabaseAnonKey!);
   
-  console.log('1. Signing in as admin@quibandsglobal.com...');
+  console.log('1. Signing in as admin@bitharshtraders.com...');
   const { data: auth, error } = await supabase.auth.signInWithPassword({
-    email: 'admin@quibandsglobal.com',
+    email: 'admin@bitharshtraders.com',
     password: 'AdminPass2026!'
   });
 

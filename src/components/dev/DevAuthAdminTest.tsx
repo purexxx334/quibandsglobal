@@ -44,7 +44,7 @@ export const DevAuthAdminTest: React.FC<DevAuthAdminTestProps> = ({
     setInternalIsOpen(false);
   };
 
-  const [testEmail, setTestEmail] = useState('testuser@quibands.com');
+  const [testEmail, setTestEmail] = useState('testuser@bitharshtraders.com');
   const [testPassword, setTestPassword] = useState('SecurePass123!');
   const [testFullName, setTestFullName] = useState('Test Trader');
 
@@ -216,7 +216,7 @@ export const DevAuthAdminTest: React.FC<DevAuthAdminTestProps> = ({
                   <Terminal className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-white font-['Outfit'] flex items-center gap-2">
+                  <h3 className="text-lg font-bold text-white font-display flex items-center gap-2">
                     Backend & Auth Integration Console
                   </h3>
                   <p className="text-xs text-slate-400 font-mono">

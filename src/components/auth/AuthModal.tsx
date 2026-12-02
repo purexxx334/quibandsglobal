@@ -204,14 +204,14 @@ export const AuthModal: React.FC<AuthModalProps> = ({
 
         {/* Modal Title & Tab Header */}
         <div className="text-center mb-6">
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-gold-400 to-amber-700 p-[1px] mx-auto mb-3 shadow-gold-sm">
+          <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-cyan-600 p-[1px] mx-auto mb-3 shadow-gold-sm">
             <div className="w-full h-full bg-dark-900 rounded-[15px] flex items-center justify-center">
               <Lock className="w-5 h-5 text-gold-400" />
             </div>
           </div>
           
-          <h3 className="text-2xl font-bold text-white font-['Outfit']">
-            {mode === 'login' ? 'Sign In to Quibands' : 'Open Mining Account'}
+          <h3 className="text-2xl font-bold text-white font-display">
+            {mode === 'login' ? 'Sign In to BitHarsh Traders' : 'Open Mining Account'}
           </h3>
           <p className="text-xs text-slate-400 mt-1">
             {mode === 'login' 

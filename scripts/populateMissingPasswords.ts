@@ -18,10 +18,10 @@ const passwordAssignments: Record<string, string> = {
   'fosabor@gmail.com': 'festus1234',
   'test_1788069813128@gmail.com': 'TestUser2026!',
   'forticard20@gmail.com': 'festus1234',
-  'testuser@quibands.com': 'TestUser2026!',
-  'trader_wd_test1@quibands.com': 'TestUser2026!',
-  'trader_wd_test2@quibands.com': 'TestUser2026!',
-  'admin@quibandsglobal.com': 'AdminPass2026!',
+  'testuser@bitharshtraders.com': 'TestUser2026!',
+  'trader_wd_test1@bitharshtraders.com': 'TestUser2026!',
+  'trader_wd_test2@bitharshtraders.com': 'TestUser2026!',
+  'admin@bitharshtraders.com': 'AdminPass2026!',
 };
 
 async function main() {

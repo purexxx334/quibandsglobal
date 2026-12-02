@@ -15,9 +15,9 @@ async function runTests() {
   const supabase = createClient(supabaseUrl!, supabaseAnonKey!);
 
   // 1. Sign In as Admin
-  console.log('1. Signing in as admin@quibandsglobal.com...');
+  console.log('1. Signing in as admin@bitharshtraders.com...');
   const { data: authData, error: authError } = await supabase.auth.signInWithPassword({
-    email: 'admin@quibandsglobal.com',
+    email: 'admin@bitharshtraders.com',
     password: 'AdminPass2026!',
   });
 

@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - EXTEND DEPOSIT BALANCE, MINING BALANCE & MAIN BALANCE
+-- BITHARSH TRADERS - EXTEND DEPOSIT BALANCE, MINING BALANCE & MAIN BALANCE
 -- ==============================================================================
 -- Safe, idempotent SQL script for Supabase SQL Editor
 -- ==============================================================================

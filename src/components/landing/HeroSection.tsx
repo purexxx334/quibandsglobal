@@ -57,7 +57,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAuth, onOpenCalc
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-gold-500"></span>
             </span>
-            <span className="text-gold-400 font-semibold uppercase tracking-wider font-mono">QUIBANDS NEXT-GEN</span>
+            <span className="text-gold-400 font-semibold uppercase tracking-wider font-mono">BITHARSH NEXT-GEN</span>
             <span className="text-slate-400">|</span>
             <span>Enterprise-Grade ASIC & Cloud Mining Infrastructure</span>
             <ArrowRight className="w-3.5 h-3.5 text-gold-400 ml-0.5" />
@@ -66,11 +66,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAuth, onOpenCalc
 
         {/* Main Hero Header */}
         <div className="text-center max-w-4xl mx-auto mb-12">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-['Outfit'] leading-[1.1] mb-6">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-display leading-[1.1] mb-6">
             Institutional <span className="gold-gradient-text">Cryptocurrency Mining</span> Built for Precision & Scale.
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-slate-300 font-normal leading-relaxed max-w-3xl mx-auto">
-            Quibands Global bridges institutional-grade ASIC computing power with a transparent, double-entry financial treasury. Deposit cryptocurrency, activate high-efficiency cloud hashrate, and stream verified mining yields directly to your portfolio.
+            BitHarsh Traders bridges institutional-grade ASIC computing power with a transparent, double-entry financial treasury. Deposit cryptocurrency, activate high-efficiency cloud hashrate, and stream verified mining yields directly to your portfolio.
           </p>
 
           {/* Action CTAs */}
@@ -173,7 +173,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAuth, onOpenCalc
                   <div className="h-4 w-[1px] bg-white/10 ml-1" />
                   <span className="text-xs font-mono text-slate-300 font-medium flex items-center gap-2">
                     <Server className="w-3.5 h-3.5 text-gold-400" />
-                    QUIBANDS-CLUSTER // NODE-01_ICELAND_HYDRO
+                    BITHARSH-CLUSTER // NODE-01_ICELAND_HYDRO
                   </span>
                 </div>
 
@@ -220,7 +220,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAuth, onOpenCalc
 
                   <div className="p-4 rounded-xl bg-dark-850/80 border border-white/5">
                     <div className="text-[11px] font-mono text-slate-400 uppercase tracking-wider mb-1 flex items-center gap-1">
-                      <Zap className="w-3 h-3 text-amber-400" /> Power Eff.
+                      <Zap className="w-3 h-3 text-cyan-400" /> Power Eff.
                     </div>
                     <div className="text-2xl font-bold font-mono text-emerald-400 tracking-tight">
                       15.5 <span className="text-xs font-normal text-slate-400">J/TH</span>
@@ -272,22 +272,22 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAuth, onOpenCalc
         {/* Global Key Stats Strip */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
           <div className="p-5 rounded-xl glass-card text-center">
-            <div className="text-3xl font-extrabold text-white font-['Outfit'] mb-1">$148.5M+</div>
+            <div className="text-3xl font-extrabold text-white font-display mb-1">$148.5M+</div>
             <div className="text-xs text-slate-400 font-medium uppercase tracking-wider">Total Hashrate Value Deployed</div>
           </div>
 
           <div className="p-5 rounded-xl glass-card text-center">
-            <div className="text-3xl font-extrabold text-gold-400 font-['Outfit'] mb-1">99.98%</div>
+            <div className="text-3xl font-extrabold text-gold-400 font-display mb-1">99.98%</div>
             <div className="text-xs text-slate-400 font-medium uppercase tracking-wider">Facility Hardware Uptime</div>
           </div>
 
           <div className="p-5 rounded-xl glass-card text-center">
-            <div className="text-3xl font-extrabold text-white font-['Outfit'] mb-1">32,400+</div>
+            <div className="text-3xl font-extrabold text-white font-display mb-1">32,400+</div>
             <div className="text-xs text-slate-400 font-medium uppercase tracking-wider">Global Registered Miners</div>
           </div>
 
           <div className="p-5 rounded-xl glass-card text-center">
-            <div className="text-3xl font-extrabold text-emerald-400 font-['Outfit'] mb-1">&lt; 15 mins</div>
+            <div className="text-3xl font-extrabold text-emerald-400 font-display mb-1">&lt; 15 mins</div>
             <div className="text-xs text-slate-400 font-medium uppercase tracking-wider">Treasury Withdrawal Processing</div>
           </div>
         </div>

@@ -52,15 +52,15 @@ export const AboutPlatform: React.FC = () => {
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 text-xs font-mono uppercase tracking-wider">
               <Globe className="w-3.5 h-3.5 animate-spin-very-slow" />
-              <span>About Quibands Global</span>
+              <span>About BitHarsh Traders</span>
             </div>
 
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-['Outfit'] tracking-tight leading-tight">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-display tracking-tight leading-tight">
               Pioneering Institutional Cloud Mining with Absolute Integrity.
             </h2>
 
             <p className="text-base text-slate-300 leading-relaxed">
-              Founded to democratize institutional-grade cryptocurrency mining, Quibands Global operates state-of-the-art data centers in prime thermodynamic regions. We bridge the gap between heavy industrial computing and retail accessibility without deceptive profit guarantees or artificial roadblocks.
+              Founded to democratize institutional-grade cryptocurrency mining, BitHarsh Traders operates state-of-the-art data centers in prime thermodynamic regions. We bridge the gap between heavy industrial computing and retail accessibility without deceptive profit guarantees or artificial roadblocks.
             </p>
 
             <p className="text-sm text-slate-400 leading-relaxed">
@@ -102,7 +102,7 @@ export const AboutPlatform: React.FC = () => {
                     <div className="w-12 h-12 rounded-xl bg-dark-800 border border-gold-500/20 flex items-center justify-center mb-4 text-gold-400 shadow-sm group-hover:scale-110 group-hover:border-gold-500/50 transition-all duration-300">
                       <Icon className="w-6 h-6" />
                     </div>
-                    <h3 className="text-base font-bold text-white font-['Outfit'] mb-2 group-hover:text-gold-300 transition-colors">
+                    <h3 className="text-base font-bold text-white font-display mb-2 group-hover:text-gold-300 transition-colors">
                       {item.title}
                     </h3>
                     <p className="text-xs text-slate-300 leading-relaxed">

@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - REFERRAL SYSTEM & ADMIN SECURITY ENHANCEMENTS
+-- BITHARSH TRADERS - REFERRAL SYSTEM & ADMIN SECURITY ENHANCEMENTS
 -- ==============================================================================
 
 -- 1. Extend profiles with referral and security columns

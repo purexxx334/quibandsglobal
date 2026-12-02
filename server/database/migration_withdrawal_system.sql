@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - PHASE 4 INCREMENTAL MIGRATION: WITHDRAWAL SYSTEM
+-- BITHARSH TRADERS - PHASE 4 INCREMENTAL MIGRATION: WITHDRAWAL SYSTEM
 -- ==============================================================================
 -- Non-Destructive Incremental Migration Script
 -- Safe to apply over existing Supabase databases.

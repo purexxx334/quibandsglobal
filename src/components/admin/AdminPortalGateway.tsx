@@ -40,7 +40,7 @@ export const AdminPortalGateway: React.FC<AdminPortalGatewayProps> = ({ onSucces
     }
   };
 
-  const isCurrentNonAdmin = user && role !== 'admin' && role !== 'moderator' && user.email?.toLowerCase() !== 'admin@quibandsglobal.com';
+  const isCurrentNonAdmin = user && role !== 'admin' && role !== 'moderator' && user.email?.toLowerCase() !== 'admin@bitharshtraders.com';
 
   return (
     <div className="min-h-screen w-full bg-dark-950 text-slate-100 flex flex-col justify-center items-center px-4 py-12 relative overflow-hidden font-sans">
@@ -64,7 +64,7 @@ export const AdminPortalGateway: React.FC<AdminPortalGatewayProps> = ({ onSucces
         
         {/* Header Branding */}
         <div className="text-center space-y-3">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-500/20 to-amber-500/10 border border-gold-500/40 text-gold-400 shadow-inner">
+          <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 border border-gold-500/40 text-gold-400 shadow-inner">
             <Shield className="w-8 h-8" />
           </div>
           <div>
@@ -111,7 +111,7 @@ export const AdminPortalGateway: React.FC<AdminPortalGatewayProps> = ({ onSucces
                 inputMode="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@quibandsglobal.com"
+                placeholder="admin@bitharshtraders.com"
                 className="w-full px-4 py-3 rounded-xl bg-dark-950/80 border border-slate-800 focus:border-gold-500 focus:ring-1 focus:ring-gold-500 text-white text-sm placeholder-slate-600 transition-all font-mono outline-none"
               />
             </div>
@@ -135,7 +135,7 @@ export const AdminPortalGateway: React.FC<AdminPortalGatewayProps> = ({ onSucces
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-gold-500 via-amber-500 to-gold-600 hover:from-gold-400 hover:to-amber-400 text-dark-950 font-black font-mono text-sm tracking-wider uppercase shadow-lg shadow-gold-500/20 hover:shadow-gold-500/40 transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+            className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-500 hover:from-emerald-300 hover:to-cyan-400 text-dark-950 font-black font-mono text-sm tracking-wider uppercase shadow-lg shadow-gold-500/20 hover:shadow-gold-500/40 transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
           >
             {loading ? (
               <>

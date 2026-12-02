@@ -11,7 +11,7 @@ router.get('/', (req: Request, res: Response) => {
     success: true,
     status: 'online',
     timestamp: new Date().toISOString(),
-    service: 'Quibands Global Core API',
+    service: 'BitHarsh Traders Core API',
     version: '1.0.0',
   });
 });

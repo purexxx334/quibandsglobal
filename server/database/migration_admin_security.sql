@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - INCREMENTAL MIGRATION (PHASE 2: ADMIN & SECURITY ADDITIONS)
+-- BITHARSH TRADERS - INCREMENTAL MIGRATION (PHASE 2: ADMIN & SECURITY ADDITIONS)
 -- This script safely updates your existing database without deleting or altering
 -- your existing users, profiles, or user roles!
 -- ==============================================================================

@@ -120,7 +120,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'n
                         }}
                         className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl transition-all active:scale-[0.98] ${
                           isSelected
-                            ? 'bg-gradient-to-r from-gold-500/25 to-amber-600/25 text-gold-300 border border-gold-400 font-bold shadow-sm'
+                            ? 'bg-gradient-to-r from-emerald-500/25 to-cyan-600/25 text-gold-300 border border-gold-400 font-bold shadow-sm'
                             : 'text-slate-200 hover:text-white bg-[#0c121e] hover:bg-[#151f32] border border-slate-800/80'
                         }`}
                       >
@@ -159,7 +159,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'n
                         }}
                         className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl transition-all active:scale-[0.98] ${
                           isSelected
-                            ? 'bg-gradient-to-r from-gold-500/25 to-amber-600/25 text-gold-300 border border-gold-400 font-bold shadow-sm'
+                            ? 'bg-gradient-to-r from-emerald-500/25 to-cyan-600/25 text-gold-300 border border-gold-400 font-bold shadow-sm'
                             : 'text-slate-200 hover:text-white bg-[#0c121e] hover:bg-[#151f32] border border-slate-800/80'
                         }`}
                       >
@@ -189,7 +189,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'n
 
           {/* Footer note */}
           <div className="p-2.5 bg-[#0a0f1a] border-t border-slate-800 text-center text-[10px] text-slate-400 font-mono font-semibold">
-            Institutional Multi-Language Engine &bull; Quibands Global
+            Institutional Multi-Language Engine &bull; BitHarsh Traders
           </div>
         </div>
       )}

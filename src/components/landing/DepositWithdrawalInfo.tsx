@@ -26,11 +26,11 @@ export const DepositWithdrawalInfo: React.FC<DepositWithdrawalInfoProps> = ({ on
             <Banknote className="w-3.5 h-3.5" />
             <span>Treasury & Settlement</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-['Outfit'] tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-display tracking-tight mb-4">
             Transparent Deposits & Instant Payouts
           </h2>
           <p className="text-base text-slate-400 leading-relaxed">
-            Every satoshi and wei in Quibands Global is accounted for with an immutable double-entry ledger. Clear segregation of your principal, active hashrate, and realized mining yield.
+            Every satoshi and wei in BitHarsh Traders is accounted for with an immutable double-entry ledger. Clear segregation of your principal, active hashrate, and realized mining yield.
           </p>
         </div>
 
@@ -41,15 +41,15 @@ export const DepositWithdrawalInfo: React.FC<DepositWithdrawalInfoProps> = ({ on
           <div className="p-8 rounded-3xl glass-panel relative overflow-hidden border border-white/10 hover:border-gold-500/30 transition-all">
             <div className="flex items-center justify-between pb-4 border-b border-white/10 mb-6">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-gold-400">
+                <div className="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-gold-400">
                   <ArrowDownLeft className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white font-['Outfit']">Deposit Pipeline</h3>
+                  <h3 className="text-xl font-bold text-white font-display">Deposit Pipeline</h3>
                   <p className="text-xs text-slate-400">Cryptocurrency Funding & Allocation</p>
                 </div>
               </div>
-              <span className="text-xs font-mono px-2.5 py-1 rounded bg-amber-500/10 text-gold-400">
+              <span className="text-xs font-mono px-2.5 py-1 rounded bg-cyan-500/10 text-gold-400">
                 0% FEES
               </span>
             </div>
@@ -108,7 +108,7 @@ export const DepositWithdrawalInfo: React.FC<DepositWithdrawalInfoProps> = ({ on
                   <ArrowUpRight className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white font-['Outfit']">Withdrawal Protocol</h3>
+                  <h3 className="text-xl font-bold text-white font-display">Withdrawal Protocol</h3>
                   <p className="text-xs text-slate-400">Direct Personal Wallet Payouts</p>
                 </div>
               </div>

@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - KYC VERIFICATION & ENHANCED PROFILE SYSTEM
+-- BITHARSH TRADERS - KYC VERIFICATION & ENHANCED PROFILE SYSTEM
 -- ==============================================================================
 -- Safe Incremental Migration for Supabase SQL Editor
 -- ==============================================================================

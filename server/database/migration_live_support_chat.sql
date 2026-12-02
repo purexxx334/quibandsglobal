@@ -1,5 +1,5 @@
 -- =========================================================================
--- QUIBANDS GLOBAL - 24/7 INTERACTIVE LIVE SUPPORT CHAT & MESSAGE BOT SYSTEM
+-- BITHARSH TRADERS - 24/7 INTERACTIVE LIVE SUPPORT CHAT & MESSAGE BOT SYSTEM
 -- =========================================================================
 
 -- 1. SUPPORT CONVERSATIONS TABLE

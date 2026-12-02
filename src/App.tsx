@@ -54,7 +54,7 @@ function MainAppContent() {
   }, []);
 
   const isSuperAdmin = Boolean(
-    user && (role === 'admin' || role === 'moderator' || user.email?.toLowerCase() === 'admin@quibandsglobal.com')
+    user && (role === 'admin' || role === 'moderator' || user.email?.toLowerCase() === 'admin@bitharshtraders.com')
   );
 
   const setAdminHubOpen = (open: boolean) => {
@@ -70,13 +70,13 @@ function MainAppContent() {
     setAdminHubOpenState(open);
     if (typeof window !== 'undefined') {
       if (open) {
-        localStorage.setItem('quibands_admin_open', 'true');
+        localStorage.setItem('bitharshtraders_admin_open', 'true');
         if (window.location.pathname !== '/admin') {
           window.history.pushState(null, '', '/admin');
           setIsAdminPath(true);
         }
       } else {
-        localStorage.removeItem('quibands_admin_open');
+        localStorage.removeItem('bitharshtraders_admin_open');
         window.history.pushState(null, '', '/');
         setIsAdminPath(false);
       }
@@ -85,7 +85,7 @@ function MainAppContent() {
 
   useEffect(() => {
     if (isSuperAdmin) {
-      if (localStorage.getItem('quibands_admin_open') === 'true' || isAdminPath) {
+      if (localStorage.getItem('bitharshtraders_admin_open') === 'true' || isAdminPath) {
         setAdminHubOpenState(true);
       }
     }

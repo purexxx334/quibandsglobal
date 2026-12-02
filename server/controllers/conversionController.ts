@@ -29,7 +29,7 @@ export class ConversionController {
         return;
       }
 
-      const generatedRef = refCode || `QB-MINE-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
+      const generatedRef = refCode || `BHT-MINE-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
 
       const { data, error } = await supabaseAdmin
         .from('conversion_requests')

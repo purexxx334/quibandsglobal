@@ -18,8 +18,8 @@ async function testMobile() {
   page.on('pageerror', (err: any) => logs.push(`[PAGE ERROR]: ${err.message}`));
 
   console.log('Navigating to http://localhost:5173 or building preview...');
-  // Let's test with https://quibandsglobal.com directly!
-  await page.goto('https://quibandsglobal.com', { waitUntil: 'networkidle', timeout: 30000 });
+  // Let's test with https://bitharshtraders.com directly!
+  await page.goto('https://bitharshtraders.com', { waitUntil: 'networkidle', timeout: 30000 });
 
   const iframes = await page.evaluate(() => {
     return Array.from(document.querySelectorAll('iframe')).map(f => ({

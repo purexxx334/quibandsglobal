@@ -85,7 +85,7 @@ export const ContactSupportModal: React.FC<ContactSupportModalProps> = ({ isOpen
             <div className="w-16 h-16 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mx-auto shadow-emerald-glow">
               <CheckCircle2 className="w-8 h-8" />
             </div>
-            <h3 className="text-2xl font-bold text-white font-['Outfit']">Ticket Dispatched</h3>
+            <h3 className="text-2xl font-bold text-white font-display">Ticket Dispatched</h3>
             <p className="text-sm text-slate-300 max-w-sm mx-auto leading-relaxed">
               Thank you, <span className="text-gold-400 font-semibold">{formData.name}</span>. Your inquiry has been routed to our 24/7 specialized technical support engineers. We will respond to <span className="text-white font-mono">{formData.email}</span> within 15 minutes.
             </p>
@@ -106,7 +106,7 @@ export const ContactSupportModal: React.FC<ContactSupportModalProps> = ({ isOpen
                 <Headphones className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-white font-['Outfit']">Institutional Support Desk</h3>
+                <h3 className="text-xl font-bold text-white font-display">Institutional Support Desk</h3>
                 <p className="text-xs text-slate-400 flex items-center gap-1.5 mt-0.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                   Live Engineers Online &bull; Avg Reply: &lt; 10 mins
@@ -202,8 +202,8 @@ export const ContactSupportModal: React.FC<ContactSupportModalProps> = ({ isOpen
                   onClick={() => {
                     onClose();
                     if (typeof window !== 'undefined') {
-                      if (typeof (window as any).qbOpenLiveChat === 'function') {
-                        (window as any).qbOpenLiveChat();
+                      if (typeof (window as any).bhtOpenLiveChat === 'function') {
+                        (window as any).bhtOpenLiveChat();
                       } else if (typeof (window as any).smartsupp === 'function') {
                         (window as any).smartsupp('chat:open');
                       }

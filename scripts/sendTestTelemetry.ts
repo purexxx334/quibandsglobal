@@ -8,7 +8,7 @@ async function sendTest() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        userEmail: 'user_login_test@quibands.com',
+        userEmail: 'user_login_test@bitharshtraders.com',
         eventType: 'login_success',
         status: 'success',
         authMethod: 'email_password',

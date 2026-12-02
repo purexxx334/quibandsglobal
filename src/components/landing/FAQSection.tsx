@@ -21,7 +21,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ onOpenContact }) => {
       id: 'faq-2',
       category: 'mining',
       question: 'Do I need to maintain physical hardware or pay electricity bills?',
-      answer: 'No. Quibands Global manages all hardware lifecycle operations, custom immersion cooling, power sub-stations, and firmwares. All operational expenses are already integrated into our wholesale renewable energy framework with zero unexpected surcharges.'
+      answer: 'No. BitHarsh Traders manages all hardware lifecycle operations, custom immersion cooling, power sub-stations, and firmwares. All operational expenses are already integrated into our wholesale renewable energy framework with zero unexpected surcharges.'
     },
     {
       id: 'faq-3',
@@ -61,7 +61,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ onOpenContact }) => {
             <HelpCircle className="w-3.5 h-3.5" />
             <span>Frequently Answered Inquiries</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-['Outfit'] tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-display tracking-tight mb-4">
             Everything You Need to Know
           </h2>
           <p className="text-base text-slate-400">
@@ -108,7 +108,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ onOpenContact }) => {
                   onClick={() => setOpenId(isOpen ? '' : faq.id)}
                   className="w-full p-6 text-left flex items-center justify-between gap-4"
                 >
-                  <span className="font-semibold text-white text-base font-['Outfit']">
+                  <span className="font-semibold text-white text-base font-display">
                     {faq.question}
                   </span>
                   <div className={`p-1.5 rounded-lg bg-dark-800 text-gold-400 transition-transform duration-200 ${isOpen ? 'rotate-180 text-gold-300' : ''}`}>
@@ -129,7 +129,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ onOpenContact }) => {
         {/* Still have questions banner */}
         <div className="mt-12 p-6 rounded-2xl glass-card text-center flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-left">
-            <h4 className="text-base font-bold text-white font-['Outfit'] flex items-center gap-2">
+            <h4 className="text-base font-bold text-white font-display flex items-center gap-2">
               <MessageSquare className="w-4 h-4 text-gold-400" />
               Have specific institutional questions?
             </h4>

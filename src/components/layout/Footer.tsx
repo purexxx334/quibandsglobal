@@ -21,14 +21,14 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenAuth }) => 
           {/* Col 1: Brand & Tagline */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 via-gold-600 to-amber-900 p-[1px] shadow-gold-sm">
-                <div className="w-full h-full bg-dark-900 rounded-[10px] flex items-center justify-center">
-                  <Cpu className="w-4 h-4 text-gold-400" />
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400 via-cyan-500 to-cyan-900 p-[1px] shadow-gold-sm overflow-hidden">
+                <div className="w-full h-full bg-dark-950 rounded-[10px] flex items-center justify-center overflow-hidden">
+                  <img src="/logo.png" alt="BitHarsh Traders Logo" className="w-full h-full object-cover" />
                 </div>
               </div>
               <div className="flex flex-col">
-                <span className="text-lg font-bold tracking-wider text-white font-['Outfit']">
-                  QUIBANDS <span className="text-gold-400 font-light">GLOBAL</span>
+                <span className="text-lg font-bold tracking-wider text-white font-display">
+                  BITHARSH <span className="text-gold-400 font-light">TRADERS</span>
                 </span>
                 <span className="text-[9px] uppercase tracking-widest text-slate-400 font-medium font-mono">
                   INSTITUTIONAL MINING INFRASTRUCTURE
@@ -37,7 +37,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenAuth }) => 
             </div>
 
             <p className="text-xs text-slate-400 max-w-sm leading-relaxed">
-              Quibands Global is a world-class enterprise cryptocurrency mining and treasury infrastructure protocol. Connecting institutional investors and global participants to high-efficiency ASIC hashpower, cold custody, and automated ledger settlements.
+              BitHarsh Traders is a world-class enterprise cryptocurrency mining and treasury infrastructure protocol. Connecting institutional investors and global participants to high-efficiency ASIC hashpower, cold custody, and automated ledger settlements.
             </p>
 
             <div className="flex items-center gap-3 pt-2">
@@ -108,7 +108,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenAuth }) => 
                 </button>
               </li>
               <li>
-                <span className="text-slate-500 font-mono text-[11px]">support@quibandsglobal.com</span>
+                <span className="text-slate-500 font-mono text-[11px]">support@bitharshtraders.com</span>
               </li>
             </ul>
           </div>
@@ -118,11 +118,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenAuth }) => 
         {/* Regulatory & Risk Disclosures */}
         <div className="pt-8 space-y-4 text-[11px] text-slate-500 leading-relaxed font-mono">
           <p>
-            <strong>Risk Disclosure:</strong> Cryptocurrency mining and digital asset participation involve market and network difficulty fluctuations. Past performance does not guarantee future yields. Quibands Global provides legitimate cloud hashrate compute and transparent pool ledger accounting without deceptive guaranteed returns. Users are responsible for verifying local regulatory compliance.
+            <strong>Risk Disclosure:</strong> Cryptocurrency mining and digital asset participation involve market and network difficulty fluctuations. Past performance does not guarantee future yields. BitHarsh Traders provides legitimate cloud hashrate compute and transparent pool ledger accounting without deceptive guaranteed returns. Users are responsible for verifying local regulatory compliance.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-white/5 text-slate-400">
             <div>
-              &copy; {new Date().getFullYear()} Quibands Global Inc. All rights reserved.
+              &copy; {new Date().getFullYear()} BitHarsh Traders Inc. All rights reserved.
             </div>
             <div className="flex items-center gap-4">
               <span className="hover:text-white cursor-pointer transition-colors">Privacy Policy</span>

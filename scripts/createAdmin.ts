@@ -21,9 +21,9 @@ const supabaseAdmin = createClient(supabaseUrl, serviceRoleKey, {
 });
 
 async function createAdminUser() {
-  const adminEmail = process.argv[2] || 'admin@quibandsglobal.com';
+  const adminEmail = process.argv[2] || 'admin@bitharshtraders.com';
   const adminPassword = process.argv[3] || 'AdminPass2026!';
-  const adminFullName = 'Quibands SuperAdmin';
+  const adminFullName = 'BitHarsh Traders SuperAdmin';
 
   console.log(`\n======================================================`);
   console.log(`🔧 CREATING / VERIFYING ADMIN ACCOUNT`);

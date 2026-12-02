@@ -17,7 +17,7 @@ export const SupportedAssets: React.FC<SupportedAssetsProps> = ({ onOpenAuth }) 
             <Coins className="w-3.5 h-3.5" />
             <span>Treasury & Liquidity</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-['Outfit'] tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-display tracking-tight mb-4">
             Supported Cryptocurrencies & Chains
           </h2>
           <p className="text-base text-slate-400 leading-relaxed">
@@ -43,7 +43,7 @@ export const SupportedAssets: React.FC<SupportedAssetsProps> = ({ onOpenAuth }) 
                       {asset.symbol.slice(0, 3)}
                     </div>
                     <div>
-                      <h3 className="text-base font-bold text-white font-['Outfit'] flex items-center gap-1.5">
+                      <h3 className="text-base font-bold text-white font-display flex items-center gap-1.5">
                         {asset.name}
                         <span className="text-xs font-mono text-slate-400 font-normal">({asset.symbol})</span>
                       </h3>

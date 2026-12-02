@@ -42,7 +42,7 @@ export const MiningCalculator: React.FC<MiningCalculatorProps> = ({ onOpenAuth }
             <Sliders className="w-3.5 h-3.5" />
             <span>Interactive Simulator</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-['Outfit'] tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-display tracking-tight mb-4">
             Hashrate Output & Yield Estimator
           </h2>
           <p className="text-base text-slate-400 leading-relaxed">
@@ -203,7 +203,7 @@ export const MiningCalculator: React.FC<MiningCalculatorProps> = ({ onOpenAuth }
           <div className="mt-8 pt-4 border-t border-white/5 flex items-start gap-2.5 text-[11px] text-slate-400 leading-relaxed">
             <Info className="w-4 h-4 text-gold-400 shrink-0 mt-0.5" />
             <p>
-              <strong>Transparent Operations Notice:</strong> Figures calculated above are accurate mathematical projections based on prevailing network difficulty and live cryptocurrency market exchange rates. Quibands Global guarantees hardware uptime and transparent pool accounting without deceptive fixed promises.
+              <strong>Transparent Operations Notice:</strong> Figures calculated above are accurate mathematical projections based on prevailing network difficulty and live cryptocurrency market exchange rates. BitHarsh Traders guarantees hardware uptime and transparent pool accounting without deceptive fixed promises.
             </p>
           </div>
 

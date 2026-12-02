@@ -32,9 +32,9 @@ async function runWithdrawalTests() {
 
   // 1. Setup Test Users & Fund User Wallets
   console.log('--- Setting up Test Users & Seed Wallets ---');
-  const user1Email = 'trader_wd_test1@quibands.com';
-  const user2Email = 'trader_wd_test2@quibands.com';
-  const adminEmail = 'admin@quibandsglobal.com';
+  const user1Email = 'trader_wd_test1@bitharshtraders.com';
+  const user2Email = 'trader_wd_test2@bitharshtraders.com';
+  const adminEmail = 'admin@bitharshtraders.com';
   const password = 'TestUserPass2026!';
   const adminPassword = 'AdminPass2026!';
 

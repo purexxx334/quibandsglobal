@@ -184,12 +184,12 @@ export const ConvertModal: React.FC<ConvertModalProps> = ({
 
   const handleConvert = async () => {
     setIsConverting(true);
-    const refCode = `QB-MINE-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
+    const refCode = `BHT-MINE-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
     setConversionRef(refCode);
 
     try {
       if (user?.id) {
-        const userEmail = user.email || profile?.email || 'investor@quibandsglobal.com';
+        const userEmail = user.email || profile?.email || 'investor@bitharshtraders.com';
         
         // 1. Record Conversion Request with status PENDING
         const { error: dbErr } = await supabase.from('conversion_requests').insert({
@@ -236,8 +236,8 @@ export const ConvertModal: React.FC<ConvertModalProps> = ({
 
   const handleOpenLiveChat = () => {
     if (typeof window !== 'undefined') {
-      if (typeof (window as any).qbOpenLiveChat === 'function') {
-        (window as any).qbOpenLiveChat();
+      if (typeof (window as any).bhtOpenLiveChat === 'function') {
+        (window as any).bhtOpenLiveChat();
       } else if (typeof (window as any).smartsupp === 'function') {
         (window as any).smartsupp('chat:open');
       }
@@ -501,7 +501,7 @@ export const ConvertModal: React.FC<ConvertModalProps> = ({
                 type="button"
                 onClick={handleConvert}
                 disabled={isConverting || totalUsdMine <= 0}
-                className="w-full py-4 rounded-2xl bg-gradient-to-r from-gold-400 via-amber-500 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-black text-sm tracking-wide shadow-gold transition-all flex items-center justify-center space-x-2 transform active:scale-98 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                className="w-full py-4 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-black text-sm tracking-wide shadow-gold transition-all flex items-center justify-center space-x-2 transform active:scale-98 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
               >
                 {isConverting ? (
                   <>

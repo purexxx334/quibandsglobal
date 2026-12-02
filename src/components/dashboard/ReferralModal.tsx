@@ -71,7 +71,7 @@ export const ReferralModal: React.FC<ReferralModalProps> = ({ isOpen, onClose })
         // Dynamically compute live referral link using current domain origin
         const origin = typeof window !== 'undefined' && window.location.origin && window.location.origin.startsWith('http')
           ? window.location.origin
-          : 'https://quibandsglobal.com';
+          : 'https://bitharshtraders.com';
         
         const liveLink = code ? `${origin}/?ref=${code}` : (json.data.referralLink || '');
         setReferralLink(liveLink);

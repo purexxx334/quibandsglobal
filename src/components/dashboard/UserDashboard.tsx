@@ -325,7 +325,7 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({ onOpenDeposit, onO
             </div>
             
             <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-              Welcome Back, <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-gold-400 to-amber-500">{activeProfile?.full_name || user?.user_metadata?.full_name || user?.user_metadata?.name || (user?.email ? user.email.split('@')[0] : 'Investor')}</span>
+              Welcome Back, <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-300 to-cyan-400">{activeProfile?.full_name || user?.user_metadata?.full_name || user?.user_metadata?.name || (user?.email ? user.email.split('@')[0] : 'Investor')}</span>
             </h1>
             <p className="text-xs sm:text-sm text-slate-400 max-w-xl">
               Real-time multi-asset vault balances, institutional portfolio management, and audited financial ledger records.
@@ -334,7 +334,7 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({ onOpenDeposit, onO
 
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center gap-3">
-            {(role === 'admin' || user?.email?.toLowerCase() === 'admin@quibandsglobal.com') && onOpenAdmin && (
+            {(role === 'admin' || user?.email?.toLowerCase() === 'admin@bitharshtraders.com') && onOpenAdmin && (
               <button
                 onClick={onOpenAdmin}
                 className="px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-500 via-amber-400 to-gold-400 text-dark-950 hover:brightness-110 font-black text-xs font-mono transition-all flex items-center gap-2 shadow-xl shadow-amber-500/30 transform active:scale-95 animate-pulse cursor-pointer border-2 border-amber-300"
@@ -371,7 +371,7 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({ onOpenDeposit, onO
 
             <button
               onClick={onOpenDeposit}
-              className="px-5 py-3 rounded-2xl bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-bold text-xs shadow-gold transition-all flex items-center gap-2 transform active:scale-95 cursor-pointer"
+              className="px-5 py-3 rounded-2xl bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-bold text-xs shadow-gold transition-all flex items-center gap-2 transform active:scale-95 cursor-pointer"
             >
               <ArrowDownCircle className="w-4 h-4" />
               <span>Deposit Assets</span>
@@ -391,7 +391,7 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({ onOpenDeposit, onO
               <button
                 type="button"
                 onClick={() => onOpenWithdrawal(depositBalanceUsd, profitBalanceUsd, mainBalanceUsd)}
-                className="px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-dark-950 font-bold text-xs shadow-md transition-all flex items-center gap-2 transform active:scale-95 cursor-pointer"
+                className="px-5 py-3 rounded-2xl bg-gradient-to-r from-cyan-400 to-teal-500 hover:from-cyan-500 hover:to-teal-600 text-dark-950 font-bold text-xs shadow-md transition-all flex items-center gap-2 transform active:scale-95 cursor-pointer"
               >
                 <ArrowUpCircle className="w-4 h-4" />
                 <span>Withdraw</span>

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: quibandsglobal
+    name: bitharshtraders
     env: node
     plan: free
     buildCommand: npm install && npm run build

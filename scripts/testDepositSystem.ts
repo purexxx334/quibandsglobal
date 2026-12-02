@@ -24,7 +24,7 @@ async function runTestSuite() {
   // Setup / Sign In
   console.log('🔑 Authenticating Test Accounts...');
   const { data: userAuth, error: userAuthErr } = await supabaseUserClient.auth.signInWithPassword({
-    email: 'testuser@quibands.com',
+    email: 'testuser@bitharshtraders.com',
     password: 'UserPass2026!',
   });
   if (userAuthErr) throw new Error(`User auth failed: ${userAuthErr.message}`);
@@ -38,7 +38,7 @@ async function runTestSuite() {
   const otherToken = otherAuth?.session?.access_token;
 
   const { data: adminAuth, error: adminAuthErr } = await supabaseAdminClient.auth.signInWithPassword({
-    email: 'admin@quibandsglobal.com',
+    email: 'admin@bitharshtraders.com',
     password: 'AdminPass2026!',
   });
   if (adminAuthErr) throw new Error(`Admin auth failed: ${adminAuthErr.message}`);
@@ -236,7 +236,7 @@ async function runTestSuite() {
   // TEST 11: Verify existing authentication still works
   console.log('\n--- TEST 11: Verify existing authentication still works ---');
   const { data: reAuth, error: reAuthErr } = await supabaseUserClient.auth.signInWithPassword({
-    email: 'testuser@quibands.com',
+    email: 'testuser@bitharshtraders.com',
     password: 'UserPass2026!',
   });
   if (!reAuthErr && reAuth.user) {

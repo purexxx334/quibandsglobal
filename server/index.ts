@@ -67,7 +67,7 @@ app.use(errorHandler);
 if (!process.env.VERCEL && !process.env.NETLIFY) {
   app.listen(env.PORT, () => {
     console.log(`\n======================================================`);
-    console.log(`🚀 QUIBANDS GLOBAL FULL-STACK SERVER RUNNING`);
+    console.log(`🚀 BITHARSH TRADERS FULL-STACK SERVER RUNNING`);
     console.log(`📡 URL: http://localhost:${env.PORT}`);
     console.log(`🩺 Health check: http://localhost:${env.PORT}/api/health`);
     console.log(`🔒 Environment: ${env.NODE_ENV}`);

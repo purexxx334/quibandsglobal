@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - PHASE 3 INCREMENTAL MIGRATION: DEPOSIT REQUEST SYSTEM
+-- BITHARSH TRADERS - PHASE 3 INCREMENTAL MIGRATION: DEPOSIT REQUEST SYSTEM
 -- ==============================================================================
 -- Non-Destructive Incremental Migration Script
 -- Safe to apply over existing databases.

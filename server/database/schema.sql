@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - ENTERPRISE CORE & SECURITY DATABASE SCHEMA
+-- BITHARSH TRADERS - ENTERPRISE CORE & SECURITY DATABASE SCHEMA
 -- Database Engine: Supabase PostgreSQL
 -- ==============================================================================
 

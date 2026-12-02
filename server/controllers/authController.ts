@@ -237,7 +237,7 @@ export class AuthController {
       }
 
       // 2. Fallback: check if mobile-based user email exists
-      const fallbackEmail = `${digitsOnly}@quibands.user`;
+      const fallbackEmail = `${digitsOnly}@bitharshtraders.user`;
       res.status(200).json({
         success: true,
         data: {

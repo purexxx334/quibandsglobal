@@ -326,7 +326,7 @@ export const DepositModal: React.FC<DepositModalProps> = ({ isOpen, onClose, onS
         <div className="flex items-center justify-between px-5 sm:px-6 py-4 sm:py-5 border-b border-slate-800 bg-dark-950/60">
 
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-gold-400 to-amber-600 flex items-center justify-center text-dark-950 shadow-gold-sm">
+            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center text-dark-950 shadow-gold-sm">
               <ArrowDownCircle className="w-6 h-6" />
             </div>
             <div>
@@ -578,7 +578,7 @@ export const DepositModal: React.FC<DepositModalProps> = ({ isOpen, onClose, onS
               <button
                 type="submit"
                 disabled={submitting || !currentActiveAddress}
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-gold-400 via-gold-500 to-amber-600 text-dark-950 font-bold text-xs shadow-gold hover:shadow-gold-lg disabled:opacity-50 disabled:cursor-not-allowed transition-all transform active:scale-[0.99] flex items-center justify-center gap-2"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-500 text-dark-950 font-bold text-xs shadow-gold hover:shadow-gold-lg disabled:opacity-50 disabled:cursor-not-allowed transition-all transform active:scale-[0.99] flex items-center justify-center gap-2"
               >
                 {submitting ? (
                   <>

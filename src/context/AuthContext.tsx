@@ -50,7 +50,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           const result = await response.json();
           if (result.success && result.data) {
             setProfile(result.data);
-            if (result.data.role === 'admin' || result.data.email?.toLowerCase() === 'admin@quibandsglobal.com') {
+            if (result.data.role === 'admin' || result.data.email?.toLowerCase() === 'admin@bitharshtraders.com') {
               setRole('admin');
             } else if (result.data.role) {
               setRole(result.data.role);
@@ -75,7 +75,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
         if (directProf) {
           setProfile(directProf as any);
-          if (directProf.role === 'admin' || directProf.email?.toLowerCase() === 'admin@quibandsglobal.com') {
+          if (directProf.role === 'admin' || directProf.email?.toLowerCase() === 'admin@bitharshtraders.com') {
             setRole('admin');
           }
           return directProf as any;
@@ -91,7 +91,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   // Helper: check user role directly from Supabase user_roles table
   const checkUserRoleDirectly = async (userId: string, email?: string) => {
-    if (email && (email.toLowerCase() === 'admin@quibandsglobal.com' || email.toLowerCase().startsWith('admin@'))) {
+    if (email && (email.toLowerCase() === 'admin@bitharshtraders.com' || email.toLowerCase().startsWith('admin@'))) {
       setRole('admin');
       return;
     }
@@ -247,7 +247,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
     try {
       const phoneDigits = cleanPhone ? cleanPhone.replace(/[^0-9]/g, '') : '';
-      const targetAuthEmail = cleanEmail || (phoneDigits ? `${phoneDigits}@quibands.user` : '');
+      const targetAuthEmail = cleanEmail || (phoneDigits ? `${phoneDigits}@bitharshtraders.user` : '');
 
       if (!targetAuthEmail || !password) {
         return { error: 'Email/Phone and password are required for registration.' };
@@ -380,11 +380,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             targetEmail = json.data.email;
           } else {
             const digits = cleanIdentifier.replace(/[^0-9]/g, '');
-            if (digits) targetEmail = `${digits}@quibands.user`;
+            if (digits) targetEmail = `${digits}@bitharshtraders.user`;
           }
         } catch (e) {
           const digits = cleanIdentifier.replace(/[^0-9]/g, '');
-          if (digits) targetEmail = `${digits}@quibands.user`;
+          if (digits) targetEmail = `${digits}@bitharshtraders.user`;
         }
       }
 

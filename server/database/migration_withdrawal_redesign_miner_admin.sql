@@ -1,5 +1,5 @@
 -- ==============================================================================
--- QUIBANDS GLOBAL - PHASE 4 REDESIGN: WITHDRAWAL SYSTEM, MINER, & ADMIN CONTROLS
+-- BITHARSH TRADERS - PHASE 4 REDESIGN: WITHDRAWAL SYSTEM, MINER, & ADMIN CONTROLS
 -- ==============================================================================
 -- Incremental Non-Destructive Migration Script
 -- Safe to run directly in Supabase SQL Editor.

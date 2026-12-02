@@ -73,7 +73,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header 
-      className={`fixed top-0 left-0 right-0 z-[99999] h-16 transition-all duration-300 bg-[#04070d] border-b border-white/10 flex items-center ${
+      className={`fixed top-0 left-0 right-0 z-[99999] h-16 transition-all duration-300 bg-[#030712]/90 backdrop-blur-xl border-b border-white/10 flex items-center ${
         isScrolled ? 'shadow-2xl' : ''
       }`}
     >
@@ -86,14 +86,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={() => onNavigateView && onNavigateView(user ? 'dashboard' : 'landing')} 
             className="flex items-center gap-3 group focus:outline-none text-left"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-gold-400 via-gold-600 to-amber-900 p-[1px] shadow-gold-sm transition-transform duration-300 group-hover:scale-105">
-              <div className="w-full h-full bg-dark-900 rounded-[11px] flex items-center justify-center">
-                <Cpu className="w-5 h-5 text-gold-400 transition-colors group-hover:text-gold-300" />
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 via-cyan-500 to-cyan-900 p-[1px] shadow-gold-sm transition-transform duration-300 group-hover:scale-105 overflow-hidden">
+              <div className="w-full h-full bg-dark-950 rounded-[11px] flex items-center justify-center overflow-hidden">
+                <img src="/logo.png" alt="BitHarsh Traders Logo" className="w-full h-full object-cover" />
               </div>
             </div>
             <div className="flex flex-col notranslate" translate="no">
-              <span className="text-base sm:text-lg font-black tracking-tight text-white font-mono flex items-center gap-1">
-                QUIBANDS<span className="text-gold-400 font-sans font-light">GLOBAL</span>
+              <span className="text-base sm:text-lg font-black tracking-tight text-white font-display flex items-center gap-1">
+                BITHARSH<span className="text-gold-400 font-sans font-light">TRADERS</span>
               </span>
               <span className="text-[9px] sm:text-[10px] tracking-widest text-slate-400 font-mono -mt-1 hidden sm:block">
                 INSTITUTIONAL MINING
@@ -157,7 +157,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {/* Deposit Action Trigger */}
                 <button
                   onClick={onOpenDeposit}
-                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-gold-400 to-amber-600 text-dark-950 font-bold text-xs shadow-gold-sm hover:shadow-gold transition-all"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-400 to-cyan-500 text-dark-950 font-bold text-xs shadow-gold-sm hover:shadow-gold-md transition-all"
                   title="Make a Deposit"
                 >
                   <Activity className="w-3.5 h-3.5" />
@@ -176,10 +176,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                   </button>
                 )}
 
-                {(role === 'admin' || user?.email?.toLowerCase() === 'admin@quibandsglobal.com') && (
+                {(role === 'admin' || user?.email?.toLowerCase() === 'admin@bitharshtraders.com') && (
                   <button
                     onClick={onOpenAdmin}
-                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/20 border border-amber-500/40 text-amber-400 hover:bg-amber-500/30 text-xs font-semibold font-mono transition-all animate-pulse"
+                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 hover:bg-cyan-500/25 text-xs font-semibold font-mono transition-all animate-pulse"
                     title="Open SuperAdmin Control Hub"
                   >
                     <ShieldCheck className="w-4 h-4" />
@@ -243,7 +243,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       {/* Mobile Drawer (Always at top-16, full viewport height, scrollable) */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed top-16 inset-x-0 bottom-0 bg-[#04070d] border-b border-white/10 shadow-2xl z-[99999] overflow-y-auto overscroll-contain h-[calc(100dvh-4rem)] animate-fadeIn">
+        <div className="lg:hidden fixed top-16 inset-x-0 bottom-0 bg-[#030712] border-b border-white/10 shadow-2xl z-[99999] overflow-y-auto overscroll-contain h-[calc(100dvh-4rem)] animate-fadeIn">
 
 
 
@@ -278,7 +278,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <div className="grid grid-cols-2 gap-2 pt-1">
                   <button
                     onClick={() => { setMobileMenuOpen(false); onOpenDeposit && onOpenDeposit(); }}
-                    className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-gold-400 to-amber-600 text-dark-950 font-bold text-xs shadow-gold-sm flex items-center justify-center gap-1.5 active:scale-95 transition"
+                    className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-500 text-dark-950 font-bold text-xs shadow-gold-sm flex items-center justify-center gap-1.5 active:scale-95 transition"
                   >
                     <Activity className="w-3.5 h-3.5" />
                     <span>DEPOSIT</span>
@@ -295,10 +295,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                   )}
                 </div>
 
-                {(role === 'admin' || user?.email?.toLowerCase() === 'admin@quibandsglobal.com') && onOpenAdmin && (
+                {(role === 'admin' || user?.email?.toLowerCase() === 'admin@bitharshtraders.com') && onOpenAdmin && (
                   <button
                     onClick={() => { setMobileMenuOpen(false); onOpenAdmin(); }}
-                    className="w-full py-2.5 px-3 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-400 font-bold text-xs font-mono flex items-center justify-center gap-2 animate-pulse"
+                    className="w-full py-2.5 px-3 rounded-xl bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-bold text-xs font-mono flex items-center justify-center gap-2 animate-pulse"
                   >
                     <ShieldCheck className="w-4 h-4" />
                     <span>OPEN ADMIN CONTROL HUB</span>

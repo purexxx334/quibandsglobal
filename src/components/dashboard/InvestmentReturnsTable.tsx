@@ -183,7 +183,7 @@ export const InvestmentReturnsTable: React.FC<InvestmentReturnsTableProps> = ({ 
             </div>
           </div>
 
-          <h2 className="text-sm sm:text-lg md:text-xl font-black tracking-wide uppercase font-['Outfit']">
+          <h2 className="text-sm sm:text-lg md:text-xl font-black tracking-wide uppercase font-display">
             <span className="text-white">INVESTMENT RETURNS, </span>
             <span className="text-[#caa34d]">ROI &amp; HOURLY RATE</span>
           </h2>

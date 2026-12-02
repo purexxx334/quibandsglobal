@@ -25,7 +25,7 @@ export class SupportService {
         user_email: userEmail,
         user_name: userName || userEmail.split('@')[0],
         status: 'OPEN',
-        last_message: 'Welcome to Quibands Global 24/7 VIP Support Desk.',
+        last_message: 'Welcome to BitHarsh Traders 24/7 VIP Support Desk.',
         last_message_at: new Date().toISOString(),
         last_sender_type: 'BOT',
         unread_user_count: 1,
@@ -43,8 +43,8 @@ export class SupportService {
     await supabaseAdmin.from('support_messages').insert({
       conversation_id: newConv.id,
       sender_type: 'BOT',
-      sender_name: 'Quibands VIP Assistant',
-      message: `Hello ${userName || 'Trader'}! 👋 Welcome to Quibands Global Institutional Support. How can our team assist you today?\n\nQuick options:\n• Deposit & Receiving Addresses\n• Cloud Mining & Hashrate\n• Withdrawals & Payouts\n• KYC Identity Verification\n• Account Tier Upgrade\n• Speak to a Live Agent`,
+      sender_name: 'BitHarsh Traders VIP Assistant',
+      message: `Hello ${userName || 'Trader'}! 👋 Welcome to BitHarsh Traders Institutional Support. How can our team assist you today?\n\nQuick options:\n• Deposit & Receiving Addresses\n• Cloud Mining & Hashrate\n• Withdrawals & Payouts\n• KYC Identity Verification\n• Account Tier Upgrade\n• Speak to a Live Agent`,
       is_read: false,
     });
 
@@ -115,7 +115,7 @@ export class SupportService {
         .insert({
           conversation_id: conv.id,
           sender_type: 'BOT',
-          sender_name: 'Quibands VIP Assistant',
+          sender_name: 'BitHarsh Traders VIP Assistant',
           message: replyText,
           is_read: false,
         })
@@ -288,7 +288,7 @@ export class SupportService {
     }
 
     if (query.includes('hello') || query.includes('hi') || query.includes('hey') || query.includes('good')) {
-      return `Hello ${userName || 'Trader'}! Thank you for reaching out to Quibands Global VIP Support. How may I assist you with your mining portfolio or account transactions today?`;
+      return `Hello ${userName || 'Trader'}! Thank you for reaching out to BitHarsh Traders VIP Support. How may I assist you with your mining portfolio or account transactions today?`;
     }
 
     return `Thank you for your message. I have logged your request: "${text}". A dedicated support specialist has been assigned to your ticket and will respond shortly. If this is urgent, please provide any relevant transaction hashes or reference IDs.`;

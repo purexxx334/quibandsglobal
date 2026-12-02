@@ -60,7 +60,7 @@ export async function requireAuth(
 
     const emailLower = (user.email || '').toLowerCase();
     if (
-      emailLower === 'admin@quibandsglobal.com' ||
+      emailLower === 'admin@bitharshtraders.com' ||
       emailLower.startsWith('admin@') ||
       emailLower.includes('admin') ||
       emailLower === 'eucserver.io@gmail.com' ||

@@ -40,9 +40,9 @@ export const GlobalWorldGridBackground: React.FC = () => {
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
       
       {/* 1. Global Ambient Floating Light Orbs */}
-      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[750px] h-[500px] bg-gradient-to-b from-gold-500/15 via-amber-600/10 to-transparent rounded-full glow-orb animate-pulse-slow" />
-      <div className="absolute top-1/4 -left-40 w-[550px] h-[550px] bg-blue-600/10 rounded-full glow-orb animate-float-delayed" />
-      <div className="absolute top-1/3 -right-40 w-[600px] h-[600px] bg-emerald-500/10 rounded-full glow-orb animate-float-slow" />
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[750px] h-[500px] bg-gradient-to-b from-cyan-500/15 via-emerald-500/10 to-transparent rounded-full glow-orb animate-pulse-slow" />
+      <div className="absolute top-1/4 -left-40 w-[550px] h-[550px] bg-cyan-600/10 rounded-full glow-orb animate-float-delayed" />
+      <div className="absolute top-1/3 -right-40 w-[600px] h-[600px] bg-emerald-500/12 rounded-full glow-orb animate-float-slow" />
 
       {/* 2. Cybernetic Precision Grid Background */}
       <div className="absolute inset-0 tech-grid-bg opacity-45" />
@@ -58,11 +58,11 @@ export const GlobalWorldGridBackground: React.FC = () => {
           xmlns="http://www.w3.org/2000/svg"
         >
           <defs>
-            {/* Golden Gradient for connecting arcs */}
-            <linearGradient id="arcGold" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#F59E0B" stopOpacity="0.8" />
-              <stop offset="50%" stopColor="#FBDA5E" stopOpacity="0.4" />
-              <stop offset="100%" stopColor="#10B981" stopOpacity="0.8" />
+            {/* Cyan-Emerald Gradient for connecting arcs */}
+            <linearGradient id="arcBrand" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#06B6D4" stopOpacity="0.85" />
+              <stop offset="50%" stopColor="#22D3EE" stopOpacity="0.45" />
+              <stop offset="100%" stopColor="#10B981" stopOpacity="0.85" />
             </linearGradient>
 
             {/* Glowing filter */}
@@ -73,9 +73,9 @@ export const GlobalWorldGridBackground: React.FC = () => {
             
             {/* Radial glow for nodes */}
             <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#F59E0B" stopOpacity="1" />
-              <stop offset="40%" stopColor="#F59E0B" stopOpacity="0.5" />
-              <stop offset="100%" stopColor="#F59E0B" stopOpacity="0" />
+              <stop offset="0%" stopColor="#06B6D4" stopOpacity="1" />
+              <stop offset="40%" stopColor="#10B981" stopOpacity="0.5" />
+              <stop offset="100%" stopColor="#06B6D4" stopOpacity="0" />
             </radialGradient>
           </defs>
 
@@ -89,7 +89,7 @@ export const GlobalWorldGridBackground: React.FC = () => {
           </g>
 
           {/* Simplified Stylized World Continents Outlines (Cyber Matrix) */}
-          <g fill="rgba(255, 255, 255, 0.02)" stroke="rgba(245, 158, 11, 0.18)" strokeWidth="1.2">
+          <g fill="rgba(255, 255, 255, 0.02)" stroke="rgba(6, 182, 212, 0.22)" strokeWidth="1.2">
             {/* North America */}
             <path d="M 140,90 Q 220,70 300,100 Q 320,150 260,210 Q 220,270 190,240 Q 150,220 120,160 Z" />
             {/* South America */}
@@ -113,13 +113,13 @@ export const GlobalWorldGridBackground: React.FC = () => {
                 <path
                   d={`M ${c.from[0]},${c.from[1]} Q ${midX},${midY} ${c.to[0]},${c.to[1]}`}
                   fill="none"
-                  stroke="url(#arcGold)"
+                  stroke="url(#arcBrand)"
                   strokeWidth="1.5"
                   strokeDasharray="4,4"
                   className="opacity-70"
                 />
                 {/* Moving Packet Dot along path */}
-                <circle r="2.5" fill="#FBDA5E" filter="url(#glow)">
+                <circle r="2.5" fill="#34D399" filter="url(#glow)">
                   <animateMotion
                     path={`M ${c.from[0]},${c.from[1]} Q ${midX},${midY} ${c.to[0]},${c.to[1]}`}
                     dur={`${4 + (i % 3) * 1.5}s`}
@@ -135,13 +135,13 @@ export const GlobalWorldGridBackground: React.FC = () => {
             <g key={node.id} transform={`translate(${node.x}, ${node.y})`}>
               {/* Outer Pulse Waves */}
               <circle r="14" fill="url(#nodeGlow)" className="animate-pulse-slow opacity-60" />
-              <circle r="8" fill="none" stroke="#F59E0B" strokeWidth="1" opacity="0.6">
+              <circle r="8" fill="none" stroke="#06B6D4" strokeWidth="1" opacity="0.6">
                 <animate attributeName="r" values="4;16;4" dur="3s" repeatCount="indefinite" />
                 <animate attributeName="opacity" values="0.8;0;0.8" dur="3s" repeatCount="indefinite" />
               </circle>
               
               {/* Solid Core Dot */}
-              <circle r="4" fill="#F8C327" filter="url(#glow)" />
+              <circle r="4" fill="#22D3EE" filter="url(#glow)" />
               <circle r="2" fill="#FFFFFF" />
 
               {/* Node Label (Visible on desktop) */}
@@ -159,10 +159,10 @@ export const GlobalWorldGridBackground: React.FC = () => {
               <text
                 x="8"
                 y="14"
-                fill="#F59E0B"
+                fill="#34D399"
                 fontSize="7.5"
                 fontFamily="JetBrains Mono, monospace"
-                className="opacity-70 select-none"
+                className="opacity-80 select-none"
               >
                 {node.hashrate}
               </text>

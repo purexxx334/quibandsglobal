@@ -117,7 +117,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
     } catch (e) {
       console.warn('Error fetching supabase session:', e);
     }
-    return localStorage.getItem('quibands_auth_token') || sessionStorage.getItem('quibands_auth_token') || '';
+    return localStorage.getItem('bitharshtraders_auth_token') || sessionStorage.getItem('bitharshtraders_auth_token') || '';
   };
 
   const applyProfileData = (prof: any) => {
@@ -322,7 +322,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
       };
 
       let isSuccess = false;
-      let refId = `QB-WD-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
+      let refId = `BHT-WD-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
 
       // 1. Try Backend API
       try {
@@ -340,7 +340,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
             const json = await res.json().catch(() => null);
             if (json?.success) {
               isSuccess = true;
-              if (json.data?.id) refId = `QB-WD-${json.data.id.slice(0, 8).toUpperCase()}`;
+              if (json.data?.id) refId = `BHT-WD-${json.data.id.slice(0, 8).toUpperCase()}`;
             }
           }
         }
@@ -369,7 +369,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
 
         if (!directWdErr && directWd) {
           isSuccess = true;
-          refId = `QB-WD-${directWd.id.slice(0, 8).toUpperCase()}`;
+          refId = `BHT-WD-${directWd.id.slice(0, 8).toUpperCase()}`;
         } else if (directWdErr) {
           console.warn('Direct Supabase withdrawal insert error:', directWdErr.message);
         }
@@ -615,7 +615,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20 active:scale-[0.99] disabled:opacity-50 cursor-pointer"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20 active:scale-[0.99] disabled:opacity-50 cursor-pointer"
               >
                 {loading ? (
                   <span>Saving Bank Details...</span>
@@ -771,7 +771,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
               <button
                 type="button"
                 onClick={handleProceedToCode}
-                className="w-2/3 py-3.5 px-6 rounded-2xl bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20 active:scale-[0.99] cursor-pointer"
+                className="w-2/3 py-3.5 px-6 rounded-2xl bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20 active:scale-[0.99] cursor-pointer"
               >
                 <span>Proceed to Clearance Code</span>
                 <ArrowRight className="w-4 h-4" />
@@ -928,7 +928,7 @@ export const WithdrawalModal: React.FC<WithdrawalModalProps> = ({
               <button
                 type="button"
                 onClick={onClose}
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-black text-xs uppercase tracking-wider transition-all shadow-lg shadow-amber-500/20 active:scale-[0.99] cursor-pointer"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-black text-xs uppercase tracking-wider transition-all shadow-lg shadow-cyan-500/20 active:scale-[0.99] cursor-pointer"
               >
                 View in Withdrawal Activity
               </button>

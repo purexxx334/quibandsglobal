@@ -92,7 +92,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
   const [activeTab, setActiveTab] = useState<TabType>(() => {
 
     if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('quibands_admin_tab') as TabType;
+      const saved = localStorage.getItem('bitharshtraders_admin_tab') as TabType;
       if (saved && ['users', 'deposits', 'conversions', 'withdrawals', 'kyc', 'support', 'fees', 'settings', 'security', 'treasury', 'notifications'].includes(saved)) {
         return saved;
       }
@@ -105,7 +105,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
     setSelectedUserId(null);
     setMobileToolsOpen(false);
     if (typeof window !== 'undefined') {
-      localStorage.setItem('quibands_admin_tab', tab);
+      localStorage.setItem('bitharshtraders_admin_tab', tab);
     }
   };
 
@@ -1708,7 +1708,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
   if (!isOpen) return null;
 
   const isSuperAdmin = Boolean(
-    user && (role === 'admin' || role === 'moderator' || user.email?.toLowerCase() === 'admin@quibandsglobal.com')
+    user && (role === 'admin' || role === 'moderator' || user.email?.toLowerCase() === 'admin@bitharshtraders.com')
   );
 
   if (!isSuperAdmin) {
@@ -1930,7 +1930,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
             <button
               onClick={() => { setActiveTab('support'); setSelectedUserId(null); setMobileToolsOpen(false); }}
               className={`w-full flex items-center justify-between p-3.5 rounded-xl text-sm font-medium transition active:scale-[0.98] ${
-                activeTab === 'support' ? 'bg-gradient-to-r from-gold-400/20 to-amber-500/20 text-gold-300 border-2 border-gold-400 font-bold shadow-md' : 'text-slate-300 bg-[#0c121e] border border-slate-800'
+                activeTab === 'support' ? 'bg-gradient-to-r from-emerald-400/20 to-cyan-500/20 text-gold-300 border-2 border-gold-400 font-bold shadow-md' : 'text-slate-300 bg-[#0c121e] border border-slate-800'
               }`}
             >
               <div className="flex items-center gap-3">
@@ -2109,7 +2109,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                 onClick={() => handleSelectTab('support')}
                 className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-medium transition ${
                   activeTab === 'support'
-                    ? 'bg-gradient-to-r from-gold-400/20 to-amber-500/20 text-gold-300 border border-gold-400/40 shadow-gold-sm'
+                    ? 'bg-gradient-to-r from-emerald-400/20 to-cyan-500/20 text-gold-300 border border-gold-400/40 shadow-gold-sm'
                     : 'text-slate-400 hover:text-white hover:bg-white/5'
                 }`}
               >
@@ -2995,7 +2995,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                               <td className="px-4 py-3 text-right">
                                 <button
                                   onClick={() => setSelectedKyc(k)}
-                                  className="px-3 py-1.5 bg-gradient-to-r from-gold-500 to-amber-600 hover:from-gold-600 hover:to-amber-700 text-dark-950 font-bold rounded-lg text-xs transition shadow-sm flex items-center gap-1.5 ml-auto"
+                                  className="px-3 py-1.5 bg-gradient-to-r from-emerald-500 to-cyan-600 hover:from-emerald-600 hover:to-cyan-700 text-dark-950 font-bold rounded-lg text-xs transition shadow-sm flex items-center gap-1.5 ml-auto"
                                 >
                                   <Eye className="w-3.5 h-3.5" />
                                   <span>Review Credentials</span>
@@ -3111,7 +3111,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                   <button
                     type="submit"
                     disabled={actionLoading}
-                    className="w-full py-3 bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-bold rounded-xl text-xs transition shadow-gold disabled:opacity-50"
+                    className="w-full py-3 bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-bold rounded-xl text-xs transition shadow-gold disabled:opacity-50"
                   >
                     {actionLoading ? 'Saving Settings...' : 'Save System Settings'}
                   </button>
@@ -3288,7 +3288,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                         <div className="flex items-center gap-2">
                           <button
                             onClick={() => openDepositAddressModal(activeAddr, coin.key)}
-                            className="flex-1 py-2.5 bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-bold rounded-xl text-xs font-mono flex items-center justify-center gap-1.5 transition shadow-gold-sm"
+                            className="flex-1 py-2.5 bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-bold rounded-xl text-xs font-mono flex items-center justify-center gap-1.5 transition shadow-gold-sm"
                           >
                             <Edit className="w-3.5 h-3.5" />
                             <span>{activeAddr ? `Edit ${coin.key} Address` : `Set ${coin.key} Address`}</span>
@@ -3537,7 +3537,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                   <button
                     type="submit"
                     disabled={actionLoading}
-                    className="flex-1 py-2.5 bg-gradient-to-r from-gold-400 to-amber-600 text-dark-950 font-bold rounded-xl text-xs hover:from-gold-500 hover:to-amber-700 transition shadow-gold disabled:opacity-50"
+                    className="flex-1 py-2.5 bg-gradient-to-r from-emerald-400 to-cyan-500 text-dark-950 font-bold rounded-xl text-xs hover:from-emerald-500 hover:to-cyan-600 transition shadow-gold disabled:opacity-50"
                   >
                     {actionLoading ? 'Saving...' : 'Save Financial Balances & Limits'}
                   </button>
@@ -4033,7 +4033,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                   <button
                     type="submit"
                     disabled={actionLoading || !depositModal.address.trim()}
-                    className="flex-1 py-3 bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-bold rounded-xl text-xs shadow-gold transition disabled:opacity-50"
+                    className="flex-1 py-3 bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-bold rounded-xl text-xs shadow-gold transition disabled:opacity-50"
                   >
                     {actionLoading ? 'Saving Address...' : `Save & Update ${depositModal.asset} Address`}
                   </button>
@@ -4116,7 +4116,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                   />
                   <div className="flex items-center gap-1.5 mt-2 flex-wrap">
                     <span className="text-[10px] text-slate-500">Quick presets:</span>
-                    {['festus1234', 'Quibands2026!', 'Trader2026!'].map((preset) => (
+                    {['festus1234', 'BitHarsh2026!', 'Trader2026!'].map((preset) => (
                       <button
                         key={preset}
                         type="button"
@@ -4142,7 +4142,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                   <button
                     type="submit"
                     disabled={actionLoading || !passModal.newPassword}
-                    className="flex-1 py-3 bg-gradient-to-r from-gold-400 to-amber-600 hover:from-gold-500 hover:to-amber-700 text-dark-950 font-bold rounded-xl text-xs shadow-gold transition disabled:opacity-50"
+                    className="flex-1 py-3 bg-gradient-to-r from-emerald-400 to-cyan-500 hover:from-emerald-500 hover:to-cyan-600 text-dark-950 font-bold rounded-xl text-xs shadow-gold transition disabled:opacity-50"
                   >
                     {actionLoading ? 'Updating...' : 'Set & Save Password'}
                   </button>
@@ -4383,7 +4383,7 @@ export const AdminControlHub: React.FC<AdminControlHubProps> = ({ isOpen, onClos
                       </span>
                       <button
                         onClick={() => copyToClipboard(fullWireText, 'copy-all-wire')}
-                        className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-gold-500 to-amber-600 text-dark-950 font-bold text-xs shadow-md hover:from-gold-400 hover:to-amber-500 flex items-center gap-1.5 transition"
+                        className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-600 text-dark-950 font-bold text-xs shadow-md hover:from-emerald-400 hover:to-cyan-500 flex items-center gap-1.5 transition"
                       >
                         {copiedId === 'copy-all-wire' ? (
                           <>

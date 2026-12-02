@@ -58,11 +58,11 @@ export const SecurityArchitecture: React.FC = () => {
             <ShieldCheck className="w-3.5 h-3.5" />
             <span>Fortress Security Architecture</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-['Outfit'] tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white font-display tracking-tight mb-4">
             Security Designed for Sovereign Capital
           </h2>
           <p className="text-base text-slate-400 leading-relaxed">
-            Quibands Global adheres to bank-grade financial standards. Our security architecture ensures that your computing capacity and cryptocurrency treasury remain impenetrable.
+            BitHarsh Traders adheres to bank-grade financial standards. Our security architecture ensures that your computing capacity and cryptocurrency treasury remain impenetrable.
           </p>
         </div>
 
@@ -79,7 +79,7 @@ export const SecurityArchitecture: React.FC = () => {
                   <div className="w-12 h-12 rounded-xl bg-dark-850 border border-white/10 flex items-center justify-center mb-5 text-emerald-400 group-hover:scale-105 transition-transform">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-lg font-bold text-white font-['Outfit'] mb-2">
+                  <h3 className="text-lg font-bold text-white font-display mb-2">
                     {pillar.title}
                   </h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
